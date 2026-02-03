@@ -1,70 +1,80 @@
-# Getting Started with Create React App
+# CodeVault - Code Snippet Manager
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, dark-themed code snippet manager with AI-powered tools to explain, improve, and convert code. Built for developers who want to organize and reuse their code efficiently.
 
-## Available Scripts
+![App Screenshot](screenshot.png)
 
-In the project directory, you can run:
+## Live Demo
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Features
+- 📝 Save, organize, and manage code snippets with titles and descriptions
+- 📁 Folder-based organization to group related snippets
+- 🏷️ Tag system for easy categorization and filtering
+- 🔍 Advanced search — search by snippet name, tags, or code content
+- 🌐 Support for 18+ programming languages
+- 🤖 AI-powered tools:
+  - **Explain Code** — Get a detailed explanation of any snippet
+  - **Improve Code** — Let AI optimize and improve your code
+  - **Convert Code** — Convert snippets between programming languages
+- 📋 One-click copy to clipboard
+- 🌙 Full dark mode UI
+- 💾 Persistent data storage using localStorage
+- 📅 Sort snippets by created or last updated date
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tech Stack
+- **Frontend:** React, Hooks (useState, useEffect)
+- **Styling:** Tailwind CSS (Dark Mode)
+- **Icons:** Lucide React
+- **AI:** Claude API (Anthropic)
+- **Storage:** localStorage
 
-### `npm test`
+## How It Works
+- **Add Snippets:** Click "New Snippet" to save a piece of code with a title, language, folder, and tags
+- **Organize with Folders:** Create custom folders to group related snippets together
+- **Filter & Search:** Use the sidebar to filter by folder, tag, or language. The search bar searches across titles, tags, and actual code content
+- **AI Tools:** Open any snippet and use the AI tools to get an explanation, improve the code, or convert it to another language
+- **Copy Code:** Click the copy button on any snippet to instantly copy the code to your clipboard
+- **Sort:** Sort your snippets by creation date or last updated date
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Installation
 
-### `npm run build`
+```bash
+# Clone the repository
+git clone [your-repo-url]
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Go into the project folder
+cd [your-app-name]
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Install dependencies
+npm install
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# Start the app
+npm start
+```
 
-### `npm run eject`
+The app will open in your browser at http://localhost:3000
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## What I Learned
+- Building a complex dark-themed UI with Tailwind CSS
+- Managing multiple related state variables with React Hooks
+- Implementing advanced search and filtering logic across multiple fields
+- Integrating the Claude AI API for code explanation, improvement, and conversion
+- Working with code snippets — parsing, cleaning, and displaying formatted code
+- Organizing components into reusable, modular pieces (modals, cards, forms)
+- Git and GitHub workflow for version control and collaboration
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Future Improvements
+- [ ] Backend API with Node.js and Express
+- [ ] User authentication and login system
+- [ ] Syntax highlighting with line numbers (using Prism.js or highlight.js)
+- [ ] Drag and drop reordering of snippets
+- [ ] Import and export snippets as JSON or ZIP
+- [ ] Snippet versioning — see edit history
+- [ ] Real-time collaboration with other developers
+- [ ] Browser extension to save code snippets directly from any website
+- [ ] Keyboard shortcuts for quick actions
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Author
+Siddharth Aggarwal
+- GitHub: https://github.com/Sid20025
